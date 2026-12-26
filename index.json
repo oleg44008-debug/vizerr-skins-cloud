@@ -1,1 +1,12 @@
-{}
+{
+  "vizerr": {
+    "username": "vizerr",
+    "skin": "skins/vizerr.png",
+    "skinHash": "cc95251322fd32e0b2e18317ac9f3473",
+    "model": "classic",
+    "cape": "capes/vizerr.png",
+    "capeHash": "2b415f57e5dae948b1c3d1366e07ed77",
+    "rev": 1,
+    "updatedAt": "2026-12-26T23:02:50.230Z"
+  }
+}
