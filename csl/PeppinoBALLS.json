@@ -1,8 +1,11 @@
 {
   "player_name": "PeppinoBALLS",
-  "last_update": 1798330159,
+  "last_update": 1798330203,
   "model_preference": [
     "default"
   ],
-  "skins": {}
+  "skins": {
+    "default": "d621e53559e2f49168a733e567b78295"
+  },
+  "cape": "8a7d148b2472dbc5de921a4d6e566194"
 }
