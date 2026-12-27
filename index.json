@@ -11,12 +11,12 @@
   },
   "peppinoballs": {
     "username": "PeppinoBALLS",
-    "skin": null,
-    "skinHash": null,
+    "skin": "skins/peppinoballs.png",
+    "skinHash": "d621e53559e2f49168a733e567b78295",
     "model": "classic",
-    "cape": null,
-    "capeHash": null,
-    "rev": 1,
-    "updatedAt": "2026-12-27T00:09:18.421Z"
+    "cape": "capes/peppinoballs.png",
+    "capeHash": "8a7d148b2472dbc5de921a4d6e566194",
+    "rev": 2,
+    "updatedAt": "2026-12-27T00:10:02.226Z"
   }
 }
