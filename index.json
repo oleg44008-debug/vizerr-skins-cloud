@@ -18,5 +18,15 @@
     "capeHash": "8a7d148b2472dbc5de921a4d6e566194",
     "rev": 3,
     "updatedAt": "2026-12-27T11:33:09.928Z"
+  },
+  "vizerr21": {
+    "username": "vizerr21",
+    "skin": "skins/vizerr21.png",
+    "skinHash": "cc95251322fd32e0b2e18317ac9f3473",
+    "model": "classic",
+    "cape": null,
+    "capeHash": null,
+    "rev": 1,
+    "updatedAt": "2026-12-27T17:28:45.242Z"
   }
 }
