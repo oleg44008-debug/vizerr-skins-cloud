@@ -24,9 +24,9 @@
     "skin": "skins/vizerr21.png",
     "skinHash": "cc95251322fd32e0b2e18317ac9f3473",
     "model": "classic",
-    "cape": null,
-    "capeHash": null,
-    "rev": 2,
-    "updatedAt": "2026-12-28T11:56:52.311Z"
+    "cape": "capes/vizerr21.png",
+    "capeHash": "2b415f57e5dae948b1c3d1366e07ed77",
+    "rev": 3,
+    "updatedAt": "2026-12-28T11:57:13.266Z"
   }
 }
